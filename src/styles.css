@@ -198,3 +198,31 @@ body{font-family:Inter,"Kantumruy Pro",Arial,sans-serif}
 .so-bottom-actions{position:fixed;bottom:0;right:0;z-index:25;margin-top:0;padding:16px 24px;background:#fff;border-top:1px solid #f0f0f0;box-shadow:0 -2px 8px #00000004;transition:left .2s}.so-workspace{margin-bottom:80px}
 
 .pi-log-details{display:flex;flex-direction:column;gap:6px}.pi-log-details>span{display:block;line-height:1.6}.pi-log-details .ant-typography{font-size:13px}
+
+/* Single-page prospect grid keeps related details together. */
+.prospect-form-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.prospect-form-grid>.ant-card{min-width:0;margin:0}
+.prospect-form-grid>.ant-card:last-child{grid-column:1/-1}
+.prospect-compact-form .ant-form-item{margin-bottom:12px}
+.prospect-compact-form .ant-card-head{min-height:48px}
+.prospect-compact-form .ant-card-body{padding:20px 20px 16px}
+.prospect-compact-form .prospect-basics-card .ant-card-body{display:flex;flex-direction:column;gap:20px}
+.prospect-compact-form .prospect-basics-card .ant-card-body>.ant-row{align-self:stretch;min-width:0}
+.prospect-compact-form .prospect-profile-upload{justify-content:flex-start;margin:0;padding:0 0 16px;border-bottom:1px solid #f0f0f0;width:100%;text-align:left}
+.prospect-compact-form .prospect-profile-upload .ant-form-item{width:100%}
+.prospect-compact-form .prospect-photo-control{flex-direction:row;align-items:center;gap:16px;flex-wrap:wrap}
+.prospect-compact-form .prospect-photo-empty{width:72px;height:72px;flex-shrink:0;font-size:28px}
+.prospect-compact-form .prospect-photo-control .ant-image{width:72px!important;height:72px!important;flex-shrink:0}
+.prospect-compact-form .prospect-photo-control .ant-image-img{width:72px!important;height:72px!important}
+.prospect-compact-form .prospect-photo-actions{justify-content:flex-start}
+.prospect-compact-form .prospect-profile-upload .ant-form-item-extra{margin-top:8px}
+.prospect-location-grid{display:contents}
+.prospect-compact-form .lead-edit-map{height:250px;margin-bottom:16px}
+.lead-edit-form:not(.prospect-compact-form)>div>.ant-card{margin-bottom:20px}
+.prospect-compact-form .prospect-create-footer{box-shadow:0 -4px 16px #00000006;margin-top:16px;flex-wrap:wrap;gap:12px}
+@media(max-width:900px){.prospect-form-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+ .prospect-compact-form .ant-card-body{padding:16px 16px 12px}
+ .prospect-compact-form .prospect-create-footer{padding:12px}
+ .prospect-compact-form .prospect-create-footer>.ant-space{width:100%;justify-content:flex-end;gap:8px!important;flex-wrap:wrap}
+}
