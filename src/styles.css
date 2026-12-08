@@ -226,3 +226,5 @@ body{font-family:Inter,"Kantumruy Pro",Arial,sans-serif}
  .prospect-compact-form .prospect-create-footer{padding:12px}
  .prospect-compact-form .prospect-create-footer>.ant-space{width:100%;justify-content:flex-end;gap:8px!important;flex-wrap:wrap}
 }
+
+.customer-profile-photo{display:flex;flex-direction:column;align-items:center;gap:6px;flex-shrink:0}.customer-profile-photo>.ant-typography{font-size:10px;line-height:1.5;color:#8c8c8c}.customer-profile-photo .ant-image{overflow:hidden;border-radius:12px}
